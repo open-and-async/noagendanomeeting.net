@@ -52,7 +52,7 @@
     "prettier-plugin-tailwindcss": "^0.8.0",
     "satori": "0.63.2",
     "schema-dts": "2.1.0",
-    "sharp": "0.35.5",
+    "sharp": "0.35.6",
     "tailwindcss": "^4.1.18",
     "typescript": "^6.0.2",
     "vitest": "^5.0.0",
